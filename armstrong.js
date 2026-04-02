@@ -14,4 +14,3 @@ if (sum === num) {
     console.log('not a armerstrong')
 }
 
-
